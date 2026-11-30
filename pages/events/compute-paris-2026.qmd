@@ -10,33 +10,4 @@ toc: false
 Materials from [Compute! Paris 2026](https://compute.events/paris2026/), held in
 Paris on November 25–26, 2026.
 
-```{=html}
-<div class="grid gap-4 home-cards">
-  <div class="g-col-12 g-col-md-6">
-    <a class="card h-100 home-card" href="http://skrub-data.org/wowah-sessionization/" target="_blank" rel="noopener">
-      <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start gap-2">
-          <h3 class="card-title h5">WoWAH player churn prediction</h3>
-          <span class="badge rounded-pill text-bg-secondary">External</span>
-        </div>
-        <p class="card-text">Predicting player churn in World of Warcraft from heartbeat data with skrub Data Ops. The site includes a blog post, slides, and the data and code.</p>
-        <span class="notebook-link external">Read the post and slides <span class="external-arrow">↗</span></span>
-      </div>
-      <div class="card-footer">skrub-data.org</div>
-    </a>
-  </div>
-  <div class="g-col-12 g-col-md-6">
-    <a class="card h-100 home-card" href="https://github.com/probabl-ai/skore-example-electricity-load" target="_blank" rel="noopener">
-      <div class="card-body">
-        <div class="d-flex justify-content-between align-items-start gap-2">
-          <h3 class="card-title h5">Electricity load forecasting with skore</h3>
-          <span class="badge rounded-pill text-bg-secondary">External</span>
-        </div>
-        <p class="card-text">An example project to experiment with skore, based on the electricity load forecasting Probabl masterclass. The repository includes the pipeline, experiments, and published reports.</p>
-        <span class="notebook-link external">Open on GitHub <span class="external-arrow">↗</span></span>
-      </div>
-      <div class="card-footer">github.com/probabl-ai</div>
-    </a>
-  </div>
-</div>
-```
+{{< include /includes/events/_compute-paris-2026-materials.md >}}

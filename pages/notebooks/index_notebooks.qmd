@@ -56,3 +56,9 @@ open on another website.
   </div>
 </div>
 ```
+
+## Compute! Paris 2026
+
+Examples presented at [Compute! Paris 2026](https://compute.events/paris2026/), held in Paris on November 25–26, 2026.
+
+{{< include /includes/events/_compute-paris-2026-materials.md >}}

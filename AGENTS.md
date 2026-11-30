@@ -114,6 +114,26 @@ Store event resources in `pages/slides/[event-name]/`:
 - Custom CSS in `style.css` (in addition to global theme)
 - Subdirectories for organized resources
 
+### Adding an Event (Reusing a Deck)
+
+Events are kept separate from slide decks so the same deck can be reused without
+duplication:
+
+1. Create `pages/events/[event-name].qmd`. Start from
+   `includes/events/_event-template.qmd`.
+2. Set `title`, `date`, `description`, and `author` in the front matter. The
+   event is picked up automatically by the **Latest events** page, which lists
+   `events/*.qmd`.
+3. If the event used an existing deck, link to it with
+   `../slides/[deck]/slides.html` instead of copying the deck. The deck stays in
+   the **Slides** archive, and several events can point to the same deck.
+4. Add external material links as cards in the event page. Shared material cards
+   live in `includes/events/` and can be pulled into other pages with
+   `{{< include /includes/events/... >}}`.
+
+See `pages/events/compute-paris-2026.qmd` and
+`includes/events/_compute-paris-2026-materials.md` for a working example.
+
 ## Working with Notebooks
 
 Notebooks are stored in `pages/notebooks/[topic]/` and can be:
