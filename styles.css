@@ -150,13 +150,13 @@
 }
 
 /* ---- Releases ---- */
-#listing-releases .quarto-post {
+.quarto-post[data-categories*="cmVsZWFzZQ"] {
   border-left: 4px solid #0d6efd;
   padding-left: 1rem;
   background-color: #f8fbff;
 }
 
-#listing-releases .listing-title a {
+.quarto-post[data-categories*="cmVsZWFzZQ"] .listing-title a {
   color: #0b5ed7;
 }
 
@@ -170,4 +170,9 @@
 
 .release-card .notebook-link {
   color: #0b5ed7;
+}
+
+/* The category tag is only used to mark release items in listings. */
+.quarto-categories {
+  display: none !important;
 }

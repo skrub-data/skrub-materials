@@ -18,8 +18,6 @@ website:
         text: Slides
       - href: pages/notebooks/index_notebooks.qmd
         text: Notebooks
-      - href: https://skrub-data.org/stable/auto_examples/index.html
-        text: Skrub Examples Gallery
       - href: pages/listings.qmd
         text: Latest events
 execute:

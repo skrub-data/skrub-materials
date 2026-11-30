@@ -35,6 +35,8 @@ Environment is managed with [pixi](https://pixi.sh). Run `pixi install` to set u
 
 - [pages/slides/](pages/slides/) — reusable RevealJS slide decks, one subdirectory per deck
 - [pages/events/](pages/events/) — event pages and conference materials
+- [pages/events/releases/](pages/events/releases/) — release entries
+- [pages/events-archive.qmd](pages/events-archive.qmd) — full events archive
 - [pages/notebooks/](pages/notebooks/) — Jupyter-based tutorials
 - [pages/slides/index_slides.qmd](pages/slides/index_slides.qmd) — listing of reusable decks
 - [pages/notebooks/index_notebooks.qmd](pages/notebooks/index_notebooks.qmd) — notebook listing

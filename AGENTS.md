@@ -35,7 +35,9 @@ pages/
 
   events/              # Event pages and conference materials
     *.qmd              # Linked automatically from the Latest events page
-    releases/          # Release entries (Releases section)
+    releases/          # Release entries (mixed into Latest events)
+
+  events-archive.qmd   # Paginated archive of all events and releases
 
   notebooks/           # Jupyter notebooks converted from .py or .ipynb
     index_notebooks.qmd
@@ -147,12 +149,15 @@ The **Slides** page is the library of reusable decks. When adding a reusable
 deck, add its path to the explicit contents list in
 `pages/slides/index_slides.qmd`.
 
+The **Latest events** page shows the 6 most recent events and releases. Older
+items are listed on `pages/events-archive.qmd`.
+
 ### Adding a Release
 
-Release entries live in `pages/events/releases/` and appear in the **Releases**
-section of the Latest events page. Start from
-`includes/events/_release-template.qmd`. Keep the `release-card` class so the
-entry uses the release styling.
+Release entries live in `pages/events/releases/` and are mixed into the Latest
+events list. Start from `includes/events/_release-template.qmd`. Keep
+`categories: [release]` so the listing colors the entry, and use the
+`release-card` class on the release page card.
 
 ## Working with Notebooks
 

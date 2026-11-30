@@ -1,5 +1,6 @@
 ---
 title: "Skrub learning materials"
+toc: false
 ---
 
 <script async defer src="https://buttons.github.io/buttons.js"></script>

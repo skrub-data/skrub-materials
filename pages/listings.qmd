@@ -1,27 +1,21 @@
 ---
 title: "Latest events"
+toc: false
 listing:
-  - id: events
-    sort: "date desc"
-    contents:
-      - "events/*.qmd"
-    type: default
-  - id: releases
-    sort: "date desc"
-    contents:
-      - "events/releases/*.qmd"
-    type: default
+  id: events
+  sort: "date desc"
+  contents:
+    - "events/*.qmd"
+    - "events/releases/*.qmd"
+  max-items: 6
+  type: default
 ---
 
-Events and conference materials where Skrub was presented. Release notes are
-listed below. For reusable decks, see the [Slides page](slides/index_slides.qmd).
-
-## Talks & conferences
+The latest talks, conferences, and releases. For the full history, see
+[All events](events-archive.qmd). For reusable decks, see the
+[Slides page](slides/index_slides.qmd).
 
 ::: {#events}
 :::
 
-## Releases
-
-::: {#releases}
-:::
+[See all events →](events-archive.qmd)
