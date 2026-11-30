@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Skrub talks – Skrub learning materials</title>
+<title>Skrub slides – Skrub learning materials</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-68f24c46d8e09aa80e7616e5157e7e16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-f1164a7fe762b6efecf6f552f4010e92.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-talks .list');
+    const listingTargetEl = window.document.querySelector('#listing-slides .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -92,18 +93,12 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-talks'] = new List('listing-talks', options);
+    window['quarto-listings']['listing-slides'] = new List('listing-slides', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -139,19 +134,18 @@ window.Quarto = {
 <link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Skrub learning materials</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -165,17 +159,14 @@ window.Quarto = {
 <span class="menu-text">Notebooks</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://skrub-data.org/stable/auto_examples/index.html"> 
-<span class="menu-text">Skrub Examples Gallery</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../../pages/listings.html"> 
-<span class="menu-text">Latest updates</span></a>
+<span class="menu-text">Latest events</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -184,22 +175,21 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#additional-material" id="toc-additional-material" class="nav-link active" data-scroll-target="#additional-material">Additional material</a></li>
-  <li><a href="#future-developments" id="toc-future-developments" class="nav-link" data-scroll-target="#future-developments">Future developments</a></li>
-  <li><a href="#all-talks" id="toc-all-talks" class="nav-link" data-scroll-target="#all-talks">All talks</a></li>
+  <li><a href="#all-slides" id="toc-all-slides" class="nav-link" data-scroll-target="#all-slides">All slides</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Skrub talks</h1>
+<h1 class="title">Skrub slides</h1>
 </div>
 
 
@@ -216,54 +206,52 @@ window.Quarto = {
 </header>
 
 
-<p>This page is used to track all the talks about skrub, together with some useful additional material.</p>
+<p>Reusable presentation decks and workshop material. For event-specific talks, see the <a href="../../pages/listings.html">Latest events page</a>.</p>
 <section id="additional-material" class="level3">
 <h3 class="anchored" data-anchor-id="additional-material">Additional material</h3>
 <ul>
 <li><a href="https://skrub-data.org/skrub-reports/examples/" target="_blank">📑 Examples of <code>TableReport</code></a></li>
-</ul>
-</section>
-<section id="future-developments" class="level3">
-<h3 class="anchored" data-anchor-id="future-developments">Future developments</h3>
-<p>These talks may become obsolete as we release new features.</p>
-<ul>
-<li><a href="../../pages/slides/expressions/expressions.html" target="_blank">🌠 Skrub recipe and expressions</a> - Skrub Workshop, January 2025 (<strong>Feature renamed to Data Ops and released in Skrub 0.6.0</strong>)</li>
 <li><a href="https://docs.google.com/presentation/d/1pIUHmqpSDi8GyRCJ_4pXUfPKEXeLoql-YxpVDK97Cxc/edit?usp=sharing" target="_blank">⌚ Timeseries and KKBox</a> - Skrub Workshop, January 2025</li>
-<li><a href="../../pages/slides/discover/discover.html" target="_blank">🔎 The Discover object</a> - Skrub Workshop, January 2025</li>
-<li><a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" target="_blank">🎓 A Skrub use case in Academia</a> - Skrub Workshop, January 2025</li>
 </ul>
-</section>
-<section id="all-talks" class="level2">
-<h2 class="anchored" data-anchor-id="all-talks">All talks</h2>
-<div id="slides">
-
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
-
-
-
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Some older talks may refer to features that have since been renamed or removed. For example, “Skrub expressions” became Data Ops in Skrub 0.6.0.</p>
+</div>
+</div>
 </section>
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-talks">
+<section id="all-slides" class="level2">
+<h2 class="anchored" data-anchor-id="all-slides">All slides</h2>
+<div id="listing-slides" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1792108800000" data-listing-file-modified-sort="1792140247170" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="834">
-<div class="thumbnail"><a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1792108800000" data-listing-file-modified-sort="1796055739438" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="834">
+<div class="thumbnail"><a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external">Skrub DataOps</a>
+<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external-icon">Skrub DataOps</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external"></a><a href="https://skrub-data.org/">skrub-data.org</a>
+<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external-icon"></a><a href="https://skrub-data.org/">skrub-data.org</a>
 </div>
-<div class="delink listing-description"><a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external">
+<div class="listing-description">
+<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external-icon">
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external">
+<a href="../../pages/slides/dataops-20-min/data_ops.html" class="no-external-icon">
 <div class="listing-date">
 Oct 16, 2026
 </div>
@@ -273,299 +261,24 @@ Riccardo Cappuzzo
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1792140247625" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1396">
-<div class="thumbnail"><a href="../../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1796055739443" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
+<div class="thumbnail"><a href="../../pages/slides/discover/discover.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">Skrub @ CFM</a>
+<a href="../../pages/slides/discover/discover.html" class="no-external-icon">Discover object</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
+<div class="listing-description">
+<a href="../../pages/slides/discover/discover.html" class="no-external-icon">
 
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
-<div class="listing-date">
-Jun 10, 2026
-</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1779926400000" data-listing-file-modified-sort="1792140247409" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1526">
-<div class="thumbnail"><a href="../../pages/slides/pyladies-tampere/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/pyladies-tampere/slides.html" class="no-external">Skrub @ PyLadies Tampere</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/pyladies-tampere/slides.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/pyladies-tampere/slides.html" class="no-external">
-
-</a></div>
-</div>
 <div class="metadata">
-<a href="../../pages/slides/pyladies-tampere/slides.html" class="no-external">
-<div class="listing-date">
-May 28, 2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1763683200000" data-listing-file-modified-sort="1792140247462" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2776">
-<div class="thumbnail"><a href="../../pages/slides/skrub-class-master/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/skrub-class-master/slides.html" class="no-external">Skrub</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/skrub-class-master/slides.html" class="no-external">Machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/skrub-class-master/slides.html" class="no-external">
-<p>This slide deck was prepared for a master course in machine learning and data science</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/skrub-class-master/slides.html" class="no-external">
-<div class="listing-date">
-Nov 21, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1763424000000" data-listing-file-modified-sort="1792140247726" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="98">
-<div class="thumbnail"><a href="../../pages/slides/talk-framatome/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/talk-framatome/slides.html" class="no-external">Skrub @ Framatome</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/talk-framatome/slides.html" class="no-external">Machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/talk-framatome/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/talk-framatome/slides.html" class="no-external">
-<div class="listing-date">
-Nov 18, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1761696000000" data-listing-file-modified-sort="1792140247659" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2747">
-<div class="thumbnail"><a href="../../pages/slides/sprint-wimlds-2025/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/sprint-wimlds-2025/slides.html" class="no-external">Women in Machine Learning &amp; Data Science</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/sprint-wimlds-2025/slides.html" class="no-external">Skrub - machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/sprint-wimlds-2025/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/sprint-wimlds-2025/slides.html" class="no-external">
-<div class="listing-date">
-Oct 29, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-listing-date-sort="1760400000000" data-listing-file-modified-sort="1792140247277" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="12" data-listing-word-count-sort="2229">
-<div class="thumbnail"><a href="../../pages/slides/p16-day-2025/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/p16-day-2025/slides.html" class="no-external">P16 Day 2025</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/p16-day-2025/slides.html" class="no-external">Skrub - Machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/p16-day-2025/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/p16-day-2025/slides.html" class="no-external">
-<div class="listing-date">
-Oct 14, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-listing-date-sort="1759276800000" data-listing-file-modified-sort="1792140247391" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2785">
-<div class="thumbnail"><a href="../../pages/slides/pydata-2025/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/pydata-2025/slides.html" class="no-external">PyData Paris 2025</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/pydata-2025/slides.html" class="no-external">Skrub - Machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/pydata-2025/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/pydata-2025/slides.html" class="no-external">
-<div class="listing-date">
-Oct 1, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo, Jérôme Dockès, Guillaume Lemaître
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-listing-date-sort="1757980800000" data-listing-file-modified-sort="1792140247697" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2898">
-<div class="thumbnail"><a href="../../pages/slides/talk-edf/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/talk-edf/slides.html" class="no-external">EDF Talk: Skrub</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/talk-edf/slides.html" class="no-external">Machine learning with dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/talk-edf/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/talk-edf/slides.html" class="no-external">
-<div class="listing-date">
-Sep 16, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="9" data-listing-date-sort="1752019200000" data-listing-file-modified-sort="1792140247338" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1717">
-<div class="thumbnail"><a href="../../pages/slides/probabl-sprint-july-2025/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/probabl-sprint-july-2025/slides.html" class="no-external">Probabl Sprint - July 2025</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/probabl-sprint-july-2025/slides.html" class="no-external">Machine Learning with Dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/probabl-sprint-july-2025/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/probabl-sprint-july-2025/slides.html" class="no-external">
-<div class="listing-date">
-Jul 9, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="10" data-listing-date-sort="1748908800000" data-listing-file-modified-sort="1792140247606" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1308">
-<div class="thumbnail"><a href="../../pages/slides/soda-kickoff/slides.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/soda-kickoff/slides.html" class="no-external">SODA Kickoff 2025</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/soda-kickoff/slides.html" class="no-external">SODA Kickoff 2025 - Machine Learning with Dataframes</a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/soda-kickoff/slides.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/soda-kickoff/slides.html" class="no-external">
-<div class="listing-date">
-Jun 3, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="11" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1792140247187" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
-<div class="thumbnail"><a href="../../pages/slides/discover/discover.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../../pages/slides/discover/discover.html" class="no-external">Discover object</a>
-</h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/discover/discover.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/discover/discover.html" class="no-external">
-
-</a></div>
-</div>
-<div class="metadata">
-<a href="../../pages/slides/discover/discover.html" class="no-external">
+<a href="../../pages/slides/discover/discover.html" class="no-external-icon">
 <div class="listing-date">
 Jan 29, 2025
 </div>
@@ -575,25 +288,24 @@ Riccardo Cappuzzo
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1792140247198" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="744">
-<div class="thumbnail"><a href="../../pages/slides/expressions/expressions.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1796055739455" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="744">
+<div class="thumbnail"><a href="../../pages/slides/expressions/expressions.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../../pages/slides/expressions/expressions.html" class="no-external">Skrub expressions</a>
+<a href="../../pages/slides/expressions/expressions.html" class="no-external-icon">Skrub expressions</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/expressions/expressions.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/expressions/expressions.html" class="no-external">
+<div class="listing-description">
+<a href="../../pages/slides/expressions/expressions.html" class="no-external-icon">
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../../pages/slides/expressions/expressions.html" class="no-external">
+<a href="../../pages/slides/expressions/expressions.html" class="no-external-icon">
 <div class="listing-date">
 Jan 29, 2025
 </div>
@@ -603,25 +315,27 @@ Jérôme Dockès
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1792140247507" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1502">
-<div class="thumbnail"><a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1796055739796" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1502">
+<div class="thumbnail"><a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external">Skrub workshop - Introducing Skrub</a>
+<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external-icon">Skrub workshop - Introducing Skrub</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external">Less wrangling, more machine learning</a>
+<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external-icon">Less wrangling, more machine learning</a>
 </div>
-<div class="delink listing-description"><a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external">
+<div class="listing-description">
+<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external-icon">
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external">
+<a href="../../pages/slides/skrub-intro/skrub-intro.html" class="no-external-icon">
 <div class="listing-date">
 Jan 29, 2025
 </div>
@@ -631,25 +345,24 @@ Riccardo Cappuzzo, Jérôme Dockès, Vincent Maladiere
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1792140247539" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="999">
-<div class="thumbnail"><a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1738108800000" data-listing-file-modified-sort="1796055739831" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="999">
+<div class="thumbnail"><a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external">A Skrub use case in academia</a>
+<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external-icon">A Skrub use case in academia</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external">
+<div class="listing-description">
+<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external-icon">
 <p>In this talk, we discuss how skrub could be used in a research project in academia.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external">
+<a href="../../pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html" class="no-external-icon">
 <div class="listing-date">
 Jan 29, 2025
 </div>
@@ -661,7 +374,13 @@ Riccardo Cappuzzo
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -740,7 +459,8 @@ Riccardo Cappuzzo
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -749,8 +469,69 @@ Riccardo Cappuzzo
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -764,6 +545,7 @@ Riccardo Cappuzzo
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -926,44 +708,54 @@ Riccardo Cappuzzo
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1061,6 +853,9 @@ Riccardo Cappuzzo
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

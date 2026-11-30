@@ -1,18 +1,26 @@
 [
   {
+    "listing": "/pages/listings.html",
+    "items": [
+      "/pages/events/compute-paris-2026.html",
+      "/pages/events/releases/skrub-0.12.0.html",
+      "/pages/events/euroscipy-2026.html",
+      "/pages/events/sprint-cfm-june-2026.html",
+      "/pages/events/pyladies-tampere.html",
+      "/pages/events/skrub-class-master.html",
+      "/pages/events/talk-framatome.html",
+      "/pages/events/sprint-wimlds-2025.html",
+      "/pages/events/p16-day-2025.html",
+      "/pages/events/pydata-2025.html",
+      "/pages/events/talk-edf.html",
+      "/pages/events/probabl-sprint-july-2025.html",
+      "/pages/events/soda-kickoff.html"
+    ]
+  },
+  {
     "listing": "/pages/slides/index_slides.html",
     "items": [
       "/pages/slides/dataops-20-min/data_ops.html",
-      "/pages/slides/sprint-cfm-june-2026/slides.html",
-      "/pages/slides/pyladies-tampere/slides.html",
-      "/pages/slides/skrub-class-master/slides.html",
-      "/pages/slides/talk-framatome/slides.html",
-      "/pages/slides/sprint-wimlds-2025/slides.html",
-      "/pages/slides/p16-day-2025/slides.html",
-      "/pages/slides/pydata-2025/slides.html",
-      "/pages/slides/talk-edf/slides.html",
-      "/pages/slides/probabl-sprint-july-2025/slides.html",
-      "/pages/slides/soda-kickoff/slides.html",
       "/pages/slides/discover/discover.html",
       "/pages/slides/expressions/expressions.html",
       "/pages/slides/skrub-intro/skrub-intro.html",
@@ -20,24 +28,21 @@
     ]
   },
   {
-    "listing": "/pages/listings.html",
+    "listing": "/pages/events-archive.html",
     "items": [
-      "/pages/notebooks/categorical-encoders/categorical-encoders.html",
-      "/pages/slides/dataops-20-min/data_ops.html",
-      "/pages/slides/sprint-cfm-june-2026/slides.html",
-      "/pages/slides/pyladies-tampere/slides.html",
-      "/pages/slides/skrub-class-master/slides.html",
-      "/pages/slides/talk-framatome/slides.html",
-      "/pages/slides/sprint-wimlds-2025/slides.html",
-      "/pages/slides/p16-day-2025/slides.html",
-      "/pages/slides/pydata-2025/slides.html",
-      "/pages/slides/talk-edf/slides.html",
-      "/pages/slides/probabl-sprint-july-2025/slides.html",
-      "/pages/slides/soda-kickoff/slides.html",
-      "/pages/slides/discover/discover.html",
-      "/pages/slides/expressions/expressions.html",
-      "/pages/slides/skrub-intro/skrub-intro.html",
-      "/pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html"
+      "/pages/events/compute-paris-2026.html",
+      "/pages/events/releases/skrub-0.12.0.html",
+      "/pages/events/euroscipy-2026.html",
+      "/pages/events/sprint-cfm-june-2026.html",
+      "/pages/events/pyladies-tampere.html",
+      "/pages/events/skrub-class-master.html",
+      "/pages/events/talk-framatome.html",
+      "/pages/events/sprint-wimlds-2025.html",
+      "/pages/events/p16-day-2025.html",
+      "/pages/events/pydata-2025.html",
+      "/pages/events/talk-edf.html",
+      "/pages/events/probabl-sprint-july-2025.html",
+      "/pages/events/soda-kickoff.html"
     ]
   }
 ]

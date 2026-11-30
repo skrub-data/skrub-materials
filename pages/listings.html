@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Latest – Skrub learning materials</title>
+<title>Latest events – Skrub learning materials</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -41,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-68f24c46d8e09aa80e7616e5157e7e16.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f1164a7fe762b6efecf6f552f4010e92.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,35 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-notebooks .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-notebooks'] = new List('listing-notebooks', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-talks .list');
+    const listingTargetEl = window.document.querySelector('#listing-events .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -120,18 +93,12 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-talks'] = new List('listing-talks', options);
+    window['quarto-listings']['listing-events'] = new List('listing-events', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -167,19 +134,18 @@ window.Quarto = {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Skrub learning materials</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -193,17 +159,14 @@ window.Quarto = {
 <span class="menu-text">Notebooks</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://skrub-data.org/stable/auto_examples/index.html"> 
-<span class="menu-text">Skrub Examples Gallery</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="../pages/listings.html" aria-current="page"> 
-<span class="menu-text">Latest updates</span></a>
+<span class="menu-text">Latest events</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -211,22 +174,13 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#blog-posts" id="toc-blog-posts" class="nav-link active" data-scroll-target="#blog-posts">Blog posts</a></li>
-  <li><a href="#talks" id="toc-talks" class="nav-link" data-scroll-target="#talks">Talks</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Latest</h1>
+<h1 class="title">Latest events</h1>
 </div>
 
 
@@ -243,123 +197,186 @@ window.Quarto = {
 </header>
 
 
-<section id="blog-posts" class="level2">
-<h2 class="anchored" data-anchor-id="blog-posts">Blog posts</h2>
-<div id="listing-notebooks" class="quarto-listing quarto-listing-container-default">
+<p>The latest talks, conferences, and releases. For the full history, see <a href="../pages/events-archive.html">All events</a>. For reusable decks, see the <a href="../pages/slides/index_slides.html">Slides page</a>.</p>
+<div id="listing-events" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1792140247167">
-<div class="thumbnail"><a href="../pages/notebooks/skrub-intro/skrub-intro.ipynb" class="no-external">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../pages/notebooks/skrub-intro/skrub-intro.ipynb" class="no-external"></a>
-</h3>
-<div class="delink listing-description"><a href="../pages/notebooks/skrub-intro/skrub-intro.ipynb" class="no-external">
-</a></div>
-</div>
-<div class="metadata">
-<a href="../pages/notebooks/skrub-intro/skrub-intro.ipynb" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1742947200000" data-listing-file-modified-sort="1792140247162" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1037">
-<div class="thumbnail"><a href="../pages/notebooks/categorical-encoders/categorical-encoders.html" class="no-external">
-
-<p class="card-img-top"><img loading='lazy' src="notebooks/categorical-encoders/categorical-encoders_files/figure-html/cell-4-output-1.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../pages/notebooks/categorical-encoders/categorical-encoders.html" class="no-external">What’s the best way to encode categorical features? A use case with Skrub encoders</a>
-</h3>
-<div class="delink listing-description"><a href="../pages/notebooks/categorical-encoders/categorical-encoders.html" class="no-external">
-Encoding categorical values (such as names, addresses, but also textual data) is a very common problem when it comes to prepare tabular data for training ML models, and…
-</a></div>
-</div>
-<div class="metadata">
-<a href="../pages/notebooks/categorical-encoders/categorical-encoders.html" class="no-external">
-<div class="listing-date">
-Mar 26, 2025
-</div>
-<div class="listing-author">
-Riccardo Cappuzzo
-</div>
-</a>
-</div>
-</div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="talks" class="level2">
-<h2 class="anchored" data-anchor-id="talks">Talks</h2>
-<div id="slides">
-
-</div>
-
-
-
-</section>
-
-<div class="quarto-listing quarto-listing-container-default" id="listing-talks">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1792108800000" data-listing-file-modified-sort="1792140247170" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="834">
-<div class="thumbnail"><a href="../pages/slides/dataops-20-min/data_ops.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1795564800000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
+<div class="thumbnail"><a href="../pages/events/compute-paris-2026.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../pages/slides/dataops-20-min/data_ops.html" class="no-external">Skrub DataOps</a>
+<a href="../pages/events/compute-paris-2026.html" class="no-external-icon">Compute! Paris 2026</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../pages/slides/dataops-20-min/data_ops.html" class="no-external"></a><a href="https://skrub-data.org/">skrub-data.org</a>
+<a href="../pages/events/compute-paris-2026.html" class="no-external-icon">Materials from the conference</a>
 </div>
-<div class="delink listing-description"><a href="../pages/slides/dataops-20-min/data_ops.html" class="no-external">
-
-</a></div>
+<div class="listing-description">
+<a href="../pages/events/compute-paris-2026.html" class="no-external-icon">
+<p>Materials from Compute! Paris 2026: WoWAH player churn prediction with skrub Data Ops and electricity load forecasting with skore.</p>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../pages/slides/dataops-20-min/data_ops.html" class="no-external">
+<a href="../pages/events/compute-paris-2026.html" class="no-external-icon">
 <div class="listing-date">
-Oct 16, 2026
+Nov 25, 2026
 </div>
 <div class="listing-author">
-Riccardo Cappuzzo
+Skrub team
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1792140247625" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1396">
-<div class="thumbnail"><a href="../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-categories="cmVsZWFzZQ==" data-listing-date-sort="1795478400000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="150">
+<div class="thumbnail"><a href="../pages/events/releases/skrub-0.12.0.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">Skrub @ CFM</a>
+<a href="../pages/events/releases/skrub-0.12.0.html" class="no-external-icon">Skrub 0.12.0</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external"></a>
+<a href="../pages/events/releases/skrub-0.12.0.html" class="no-external-icon">Release</a>
 </div>
-<div class="delink listing-description"><a href="../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
-
-</a></div>
+<div class="listing-description">
+<a href="../pages/events/releases/skrub-0.12.0.html" class="no-external-icon">
+<p>Skrub 0.12.0 release.</p>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../pages/slides/sprint-cfm-june-2026/slides.html" class="no-external">
+<a href="../pages/events/releases/skrub-0.12.0.html" class="no-external-icon">
+<div class="listing-date">
+Nov 24, 2026
+</div>
+<div class="listing-author">
+Skrub team
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1784505600000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="143">
+<div class="thumbnail"><a href="../pages/events/euroscipy-2026.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../pages/events/euroscipy-2026.html" class="no-external-icon">EuroSciPy 2026</a>
+</h3>
+<div class="listing-subtitle">
+<a href="../pages/events/euroscipy-2026.html" class="no-external-icon">Skrub presentation</a>
+</div>
+<div class="listing-description">
+<a href="../pages/events/euroscipy-2026.html" class="no-external-icon">
+<p>Skrub at EuroSciPy 2026 in Kraków, Poland.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../pages/events/euroscipy-2026.html" class="no-external-icon">
+<div class="listing-date">
+Jul 20, 2026
+</div>
+<div class="listing-author">
+Jérôme Dockès
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-listing-date-sort="1781049600000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="133">
+<div class="thumbnail"><a href="../pages/events/sprint-cfm-june-2026.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../pages/events/sprint-cfm-june-2026.html" class="no-external-icon">Skrub @ CFM</a>
+</h3>
+<div class="listing-description">
+<a href="../pages/events/sprint-cfm-june-2026.html" class="no-external-icon">
+<p>Skrub at CFM.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../pages/events/sprint-cfm-june-2026.html" class="no-external-icon">
 <div class="listing-date">
 Jun 10, 2026
 </div>
 </a>
 </div>
 </div>
+<div class="quarto-post image-right" data-index="4" data-listing-date-sort="1779926400000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="135">
+<div class="thumbnail"><a href="../pages/events/pyladies-tampere.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../pages/events/pyladies-tampere.html" class="no-external-icon">Skrub @ PyLadies Tampere</a>
+</h3>
+<div class="listing-description">
+<a href="../pages/events/pyladies-tampere.html" class="no-external-icon">
+<p>Skrub at PyLadies Tampere.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../pages/events/pyladies-tampere.html" class="no-external-icon">
+<div class="listing-date">
+May 28, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-listing-date-sort="1763683200000" data-listing-file-modified-sort="1796055739418" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="149">
+<div class="thumbnail"><a href="../pages/events/skrub-class-master.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../pages/events/skrub-class-master.html" class="no-external-icon">Skrub master course</a>
+</h3>
+<div class="listing-subtitle">
+<a href="../pages/events/skrub-class-master.html" class="no-external-icon">Machine learning with dataframes</a>
+</div>
+<div class="listing-description">
+<a href="../pages/events/skrub-class-master.html" class="no-external-icon">
+<p>A master course in machine learning and data science with Skrub.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../pages/events/skrub-class-master.html" class="no-external-icon">
+<div class="listing-date">
+Nov 21, 2025
+</div>
+<div class="listing-author">
+Riccardo Cappuzzo
+</div>
+</a>
+</div>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+<p><a href="../pages/events-archive.html">See all events →</a></p>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -438,7 +455,8 @@ Jun 10, 2026
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -447,8 +465,69 @@ Jun 10, 2026
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -462,6 +541,7 @@ Jun 10, 2026
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -624,44 +704,54 @@ Jun 10, 2026
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -759,6 +849,9 @@ Jun 10, 2026
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

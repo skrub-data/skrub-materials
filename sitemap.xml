@@ -1,91 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://skrub-data.org/skrub-materials/images/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.151Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/index.html</loc>
+    <lastmod>2026-11-30T16:22:19.417Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/notebooks/skrub-intro/skrub-intro.html</loc>
-    <lastmod>2026-10-16T08:44:07.167Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/pydata-2025.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/p16-day-2025/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.277Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/sprint-wimlds-2025.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/talk-framatome/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.726Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/skrub-class-master.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/probabl-sprint-july-2025/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.338Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/pyladies-tampere.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/expressions/expressions.html</loc>
-    <lastmod>2026-10-16T08:44:07.198Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/p16-day-2025.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/discover/discover.html</loc>
-    <lastmod>2026-10-16T08:44:07.187Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/talk-edf/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.697Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-class-master/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.462Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/index_slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.228Z</lastmod>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/compute-paris-2026.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
     <loc>https://skrub-data.org/skrub-materials/pages/listings.html</loc>
-    <lastmod>2026-10-16T08:44:07.153Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/index.html</loc>
-    <lastmod>2026-10-16T08:44:07.153Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/pyladies-tampere/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.409Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html</loc>
-    <lastmod>2026-10-16T08:44:07.539Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/dataops-20-min/data_ops.html</loc>
-    <lastmod>2026-10-16T08:44:07.170Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-intro/skrub-intro.html</loc>
-    <lastmod>2026-10-16T08:44:07.507Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/pydata-2025/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.391Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/sprint-cfm-june-2026/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.625Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/soda-kickoff/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.606Z</lastmod>
-  </url>
-  <url>
-    <loc>https://skrub-data.org/skrub-materials/pages/slides/sprint-wimlds-2025/slides.html</loc>
-    <lastmod>2026-10-16T08:44:07.659Z</lastmod>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
   <url>
     <loc>https://skrub-data.org/skrub-materials/pages/notebooks/categorical-encoders/categorical-encoders.html</loc>
-    <lastmod>2026-10-16T08:44:07.162Z</lastmod>
+    <lastmod>2026-11-30T16:22:19.428Z</lastmod>
   </url>
   <url>
     <loc>https://skrub-data.org/skrub-materials/pages/notebooks/index_notebooks.html</loc>
-    <lastmod>2026-10-16T08:44:07.162Z</lastmod>
+    <lastmod>2026-11-30T16:22:19.428Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/talk-edf/slides.html</loc>
+    <lastmod>2026-11-30T16:22:20.002Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/talk-framatome/slides.html</loc>
+    <lastmod>2026-11-30T16:22:20.031Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-class-master/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.745Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-retrieve-merge-predict/skrub-retrieve-merge-predict.html</loc>
+    <lastmod>2026-11-30T16:22:19.831Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/discover/discover.html</loc>
+    <lastmod>2026-11-30T16:22:19.443Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/sprint-cfm-june-2026/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.922Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/sprint-wimlds-2025/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.959Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/p16-day-2025/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.545Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/skrub-intro/skrub-intro.html</loc>
+    <lastmod>2026-11-30T16:22:19.796Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/probabl-sprint-july-2025/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.611Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/dataops-20-min/data_ops.html</loc>
+    <lastmod>2026-11-30T16:22:19.438Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/soda-kickoff/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.904Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/pyladies-tampere/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.687Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/expressions/expressions.html</loc>
+    <lastmod>2026-11-30T16:22:19.455Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/index_slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.490Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/slides/pydata-2025/slides.html</loc>
+    <lastmod>2026-11-30T16:22:19.669Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/notebooks/skrub-intro/skrub-intro.html</loc>
+    <lastmod>2026-11-30T16:22:19.435Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events-archive.html</loc>
+    <lastmod>2026-11-30T16:22:19.417Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/talk-edf.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/soda-kickoff.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/releases/skrub-0.12.0.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/sprint-cfm-june-2026.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/probabl-sprint-july-2025.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/talk-framatome.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://skrub-data.org/skrub-materials/pages/events/euroscipy-2026.html</loc>
+    <lastmod>2026-11-30T16:22:19.418Z</lastmod>
   </url>
 </urlset>
