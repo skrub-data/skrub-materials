@@ -42,7 +42,7 @@ slides, notebooks and talks used to teach and present Skrub.
       <div class="card-body">
         <div class="card-icon">🗓️</div>
         <h3 class="card-title h5">Latest events</h3>
-        <p class="card-text">The most recent talks and where Skrub was presented.</p>
+        <p class="card-text">The most recent talks, workshops and conference materials.</p>
       </div>
       <div class="card-footer">See latest events <span class="card-arrow">→</span></div>
     </a>

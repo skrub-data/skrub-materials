@@ -137,3 +137,12 @@
 .notebook-link.external .arrow {
   transform: none;
 }
+
+.external-arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.home-card:hover .external-arrow {
+  transform: translate(2px, -2px);
+}
