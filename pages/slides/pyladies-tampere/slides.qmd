@@ -14,7 +14,6 @@ format:
         transition: slide
         theme: simple
         logo: /images/skrub.svg
-        css: style.css
         footer: "https://skrub-data.org/skrub-materials/"
 incremental: false
 params: 

@@ -700,7 +700,7 @@ predictions.skb.full_report()
 ```
 <br/>
 
-<a href="dataop_report/index.html" target="_blank">Execution report</a>
+<a href="resources/dataop_report/index.html" target="_blank">Execution report</a>
 
 Each node:
 
