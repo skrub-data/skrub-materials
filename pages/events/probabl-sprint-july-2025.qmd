@@ -1,0 +1,30 @@
+---
+title: "Probabl Sprint - July 2025"
+subtitle: "Machine Learning with Dataframes"
+date: 2025-07-09
+author: "Riccardo Cappuzzo"
+description: "Skrub at the Probabl sprint in July 2025."
+toc: false
+---
+
+Materials from the Probabl sprint in July 2025.
+
+```{=html}
+<div class="grid gap-4 notebook-cards">
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Slides</h3>
+          <span class="badge rounded-pill text-bg-success">In this site</span>
+        </div>
+        <p class="card-text">The deck presented at the Probabl sprint.</p>
+        <a class="notebook-link" href="../slides/probabl-sprint-july-2025/slides.html">Open the slides <span class="arrow">→</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">Slides</span>
+      </div>
+    </div>
+  </div>
+</div>
+```

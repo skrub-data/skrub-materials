@@ -26,13 +26,19 @@ pixi run render-all              # Render all content
 ### Main Directory Layout
 ```
 pages/
-  slides/              # Presentation slides (revealjs format)
-    index_slides.qmd   # Listing of all slide presentations
-    [event-name]/      # Each event/talk has its own directory
+  slides/              # Reusable presentation decks (revealjs format)
+    index_slides.qmd   # Listing of reusable decks
+    [deck-name]/       # Each deck has its own directory
       slides.qmd       # Main slide file
-      style.css        # Optional: event-specific styling
-      [resources]/     # Event-specific data files, images, etc.
-  
+      style.css        # Optional: deck-specific styling
+      [resources]/     # Deck-specific data files, images, etc.
+
+  events/              # Event pages and conference materials
+    *.qmd              # Linked automatically from the Latest events page
+    releases/          # Release entries (mixed into Latest events)
+
+  events-archive.qmd   # Paginated archive of all events and releases
+
   notebooks/           # Jupyter notebooks converted from .py or .ipynb
     index_notebooks.qmd
     [topic]/           # Organized by topic
@@ -40,6 +46,7 @@ pages/
 includes/              # Reusable markdown snippets (shared across presentations)
   data_ops/            # Data operations content
   encoders/            # Feature encoding content
+  events/              # Shared event material cards
   preparation/         # Data preparation content
   talk-sections/       # Reusable talk sections
 
@@ -114,6 +121,44 @@ Store event resources in `pages/slides/[event-name]/`:
 - Custom CSS in `style.css` (in addition to global theme)
 - Subdirectories for organized resources
 
+### Adding an Event (Reusing a Deck)
+
+Events are kept separate from slide decks so the same deck can be reused without
+duplication:
+
+1. Create `pages/events/[event-name].qmd`. Start from
+   `includes/events/_event-template.qmd`.
+2. Set `title`, `date`, `description`, and `author` in the front matter. The
+   event is picked up automatically by the **Latest events** page, which lists
+   `events/*.qmd`.
+3. If the event used an existing deck, link to it with
+   `../slides/[deck]/slides.html` instead of copying the deck. The deck file
+   stays under `pages/slides/[deck]/` and is still rendered. Event-specific decks
+   are not added to the Slides page contents; they are reached through their
+   event pages. Reusable decks are listed explicitly in
+   `pages/slides/index_slides.qmd`, and several events can point to the same
+   reusable deck.
+4. Add external material links as cards in the event page. Shared material cards
+   live in `includes/events/` and can be pulled into other pages with
+   `{{< include /includes/events/... >}}`.
+
+See `pages/events/compute-paris-2026.qmd` and
+`includes/events/_compute-paris-2026-materials.md` for a working example.
+
+The **Slides** page is the library of reusable decks. When adding a reusable
+deck, add its path to the explicit contents list in
+`pages/slides/index_slides.qmd`.
+
+The **Latest events** page shows the 6 most recent events and releases. Older
+items are listed on `pages/events-archive.qmd`.
+
+### Adding a Release
+
+Release entries live in `pages/events/releases/` and are mixed into the Latest
+events list. Start from `includes/events/_release-template.qmd`. Keep
+`categories: [release]` so the listing colors the entry, and use the
+`release-card` class on the release page card.
+
 ## Working with Notebooks
 
 Notebooks are stored in `pages/notebooks/[topic]/` and can be:
@@ -179,7 +224,8 @@ ipython = ">=9.7.0,<10"          # IPython kernel
 
 | Location | File Type | Purpose |
 |----------|-----------|---------|
-| `pages/slides/[event]/` | `.qmd` | Presentation source (revealjs) |
+| `pages/slides/[event]/` | `.qmd` | Reusable presentation source (revealjs) |
+| `pages/events/` | `.qmd` | Event pages and conference materials |
 | `pages/notebooks/[topic]/` | `.ipynb` or `.py` | Notebook content |
 | `includes/[category]/` | `.md` | Reusable markdown snippets |
 | `resources/` | `.csv`, `.json`, `.html` | Data and assets for all presentations |

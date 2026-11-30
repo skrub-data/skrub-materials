@@ -2,6 +2,78 @@
 title: "Skrub tutorials and long-form posts"
 ---
 
-- <a href="skrub-intro/skrub-intro.py" target="_blank">An introductory notebook for skrub</a>
-- <a href="categorical-encoders/categorical-encoders.ipynb" target="_blank">Comparing different categorical encoders.</a>
-- <a href="https://github.com/skrub-data/EuroSciPy2025" target="_blank">EuroSciPy 2025 Tutorial</a>
+Notebooks and long-form posts for learning Skrub. Cards marked
+<span class="badge rounded-pill text-bg-success">In this site</span> open here;
+cards marked <span class="badge rounded-pill text-bg-secondary">External</span>
+open on another website.
+
+```{=html}
+<div class="grid gap-4 notebook-cards">
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Introduction to Skrub</h3>
+          <span class="badge rounded-pill text-bg-success">In this site</span>
+        </div>
+        <p class="card-text">A guided tour of Skrub, from dataframes to machine learning.</p>
+        <a class="notebook-link" href="skrub-intro/skrub-intro.html">Read the notebook <span class="arrow">→</span></a>
+      </div>
+      <div class="card-footer">
+        <a class="small" href="skrub-intro/skrub-intro.ipynb" download>Download .ipynb</a>
+      </div>
+    </div>
+  </div>
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Comparing categorical encoders</h3>
+          <span class="badge rounded-pill text-bg-success">In this site</span>
+        </div>
+        <p class="card-text">A comparison of the different categorical encoders available in Skrub.</p>
+        <a class="notebook-link" href="categorical-encoders/categorical-encoders.html">Read the notebook <span class="arrow">→</span></a>
+      </div>
+      <div class="card-footer">
+        <a class="small" href="categorical-encoders/categorical-encoders.ipynb?download=1" download>Download .ipynb</a>
+      </div>
+    </div>
+  </div>
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">EuroSciPy 2025 Tutorial</h3>
+          <span class="badge rounded-pill text-bg-secondary">External</span>
+        </div>
+        <p class="card-text">The full tutorial materials from EuroSciPy 2025, hosted on GitHub.</p>
+        <a class="notebook-link external" href="https://github.com/skrub-data/EuroSciPy2025" target="_blank" rel="noopener">Open on GitHub <span class="arrow">↗</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">Opens in a new tab</span>
+      </div>
+    </div>
+  </div>
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Skrub tutorials</h3>
+          <span class="badge rounded-pill text-bg-secondary">External</span>
+        </div>
+        <p class="card-text">A full course on Skrub, with a book, slides, and interactive JupyterLite exercises.</p>
+        <a class="notebook-link external" href="https://skrub-data.org/skrub-tutorials/" target="_blank" rel="noopener">Open the tutorials <span class="arrow">↗</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">skrub-data.org</span>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+## Compute! Paris 2026
+
+Examples presented at [Compute! Paris 2026](https://compute.events/paris2026/), held in Paris on November 25–26, 2026.
+
+{{< include /includes/events/_compute-paris-2026-materials.md >}}

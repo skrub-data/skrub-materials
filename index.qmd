@@ -1,29 +1,69 @@
 ---
-title: "Skrub learning materials index"
+title: "Skrub learning materials"
+toc: false
 ---
-<!-- Place this tag in your head or just before your close body tag. -->
+
 <script async defer src="https://buttons.github.io/buttons.js"></script>
 
-![](images/skrub.svg){width=320 fig-align="center"}
+::: {.home-hero}
+![](images/skrub.svg){.home-logo}
 
-<!-- Place this tag where you want the button to render. -->
+This is the [Skrub](https://skrub-data.org/stable/) learning materials website:
+slides, notebooks and talks used to teach and present Skrub.
+
 <a class="github-button" href="https://github.com/skrub-data/skrub" data-color-scheme="no-preference: light; light: light; dark: dark;" data-size="large" data-show-count="true" aria-label="Star skrub-data/skrub on GitHub">Star</a>
+:::
 
+## Explore the material
 
-This is the [Skrub](https://skrub-data.org/stable/) learning materials website: 
-this is where you'll be able to find all the material that is used to teach and 
-present Skrub to audiences. 
+```{=html}
+<div class="grid gap-4 home-cards">
+  <div class="g-col-12 g-col-md-4">
+    <a class="card h-100 home-card" href="pages/slides/index_slides.html">
+      <div class="card-body">
+        <div class="card-icon">📊</div>
+        <h3 class="card-title h5">Slides</h3>
+        <p class="card-text">Reusable presentation decks and workshop material.</p>
+      </div>
+      <div class="card-footer">Browse slides <span class="card-arrow">→</span></div>
+    </a>
+  </div>
+  <div class="g-col-12 g-col-md-4">
+    <a class="card h-100 home-card" href="pages/notebooks/index_notebooks.html">
+      <div class="card-body">
+        <div class="card-icon">📓</div>
+        <h3 class="card-title h5">Notebooks</h3>
+        <p class="card-text">Long-form tutorials and worked examples you can run yourself.</p>
+      </div>
+      <div class="card-footer">Open notebooks <span class="card-arrow">→</span></div>
+    </a>
+  </div>
+  <div class="g-col-12 g-col-md-4">
+    <a class="card h-100 home-card" href="pages/listings.html">
+      <div class="card-body">
+        <div class="card-icon">🗓️</div>
+        <h3 class="card-title h5">Latest events</h3>
+        <p class="card-text">Events and conference materials where Skrub was presented.</p>
+      </div>
+      <div class="card-footer">See latest events <span class="card-arrow">→</span></div>
+    </a>
+  </div>
+</div>
+```
 
-Slides for presentations, talks and lectures are in 
-[slides section](pages/slides/index_slides.qmd).
-Notebooks and blog posts are instead located in the 
-[notebook section](pages/notebooks/index_notebooks.qmd).
+## Useful links
 
-Note that the material that is gathered here may become obsolete depending on 
-the development of Skrub.
+```{=html}
+<div class="useful-links">
+  <a href="https://skrub-data.org/skrub-tutorials/">Skrub tutorials</a>
+  <a href="https://skrub-data.org/stable/reference/index.html">API documentation</a>
+  <a href="https://skrub-data.org/stable/auto_examples/index.html">Examples gallery</a>
+  <a href="https://github.com/skrub-data/skrub">GitHub repository</a>
+</div>
+```
 
-For up-to-date information on Skrub and its API refer to the 
-[documentation](https://skrub-data.org/stable/reference/index.html), while  
-additional examples are available in the 
-[main gallery](https://skrub-data.org/stable/auto_examples/index.html). 
-Material on the main website is constantly tested with the latest version of Skrub. 
+::: {.callout-note}
+Material gathered here may become obsolete as Skrub evolves. For up-to-date
+information refer to the [documentation](https://skrub-data.org/stable/reference/index.html)
+and the [examples gallery](https://skrub-data.org/stable/auto_examples/index.html).
+:::

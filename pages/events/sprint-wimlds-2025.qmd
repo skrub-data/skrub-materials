@@ -1,0 +1,30 @@
+---
+title: "Women in Machine Learning & Data Science"
+subtitle: "Skrub - machine learning with dataframes"
+date: 2025-10-29
+author: "Riccardo Cappuzzo"
+description: "Skrub at Women in Machine Learning & Data Science."
+toc: false
+---
+
+Materials from Women in Machine Learning & Data Science.
+
+```{=html}
+<div class="grid gap-4 notebook-cards">
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Slides</h3>
+          <span class="badge rounded-pill text-bg-success">In this site</span>
+        </div>
+        <p class="card-text">The deck presented at Women in Machine Learning & Data Science.</p>
+        <a class="notebook-link" href="../slides/sprint-wimlds-2025/slides.html">Open the slides <span class="arrow">→</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">Slides</span>
+      </div>
+    </div>
+  </div>
+</div>
+```

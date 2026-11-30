@@ -1,0 +1,38 @@
+---
+title: "Event name"
+subtitle: "Materials from the event"
+date: 2026-01-01
+author: "Skrub team"
+description: "One-line description for the Latest events listing."
+toc: false
+---
+
+Materials from [Event name](https://example.com/), held in ... on ....
+
+```{=html}
+<div class="grid gap-4 notebook-cards">
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Slides</h3>
+          <span class="badge rounded-pill text-bg-success">In this site</span>
+        </div>
+        <p class="card-text">The deck used at this event.</p>
+        <a class="notebook-link" href="../slides/<deck-directory>/slides.html">Open the slides <span class="arrow">→</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">Reused deck</span>
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+<!--
+Copy this file to pages/events/<event>.qmd and replace the placeholders.
+The event appears automatically in the Latest events page (events/*.qmd).
+Link to an existing deck with ../slides/<deck-directory>/slides.html; do not
+copy the deck. For shared external material cards, see
+includes/events/_compute-paris-2026-materials.md.
+-->

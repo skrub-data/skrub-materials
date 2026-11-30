@@ -1,0 +1,13 @@
+---
+title: "Compute! Paris 2026"
+subtitle: "Materials from the conference"
+date: 2026-11-25
+author: "Skrub team"
+description: "Materials from Compute! Paris 2026: WoWAH player churn prediction with skrub Data Ops and electricity load forecasting with skore."
+toc: false
+---
+
+Materials from [Compute! Paris 2026](https://compute.events/paris2026/), held in
+Paris on November 25–26, 2026.
+
+{{< include /includes/events/_compute-paris-2026-materials.md >}}

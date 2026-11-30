@@ -1,0 +1,18 @@
+---
+title: "All events"
+toc: false
+listing:
+  id: events-archive
+  sort: "date desc"
+  contents:
+    - "events/*.qmd"
+    - "events/releases/*.qmd"
+  page-size: 6
+  type: default
+---
+
+All talks, conferences, and releases. For the latest, see the
+[Latest events page](listings.qmd).
+
+::: {#events-archive}
+:::
