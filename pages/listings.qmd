@@ -1,30 +1,18 @@
 ---
-title: "Latest "
-listing: 
-    - id: notebooks
-      sort: "date desc"
-      contents:
-        - "notebooks/*/*.qmd"
-        - "notebooks/*/*.ipynb"
-      exclude:
-        - file: "notebooks/index_notebooks.qmd"
-      max-items: 3
-    - id: talks
-      sort: "date desc"
-      contents:
-        - "slides/*/*.qmd"
-      exclude:
-        - file: "slides/index_slides.qmd"
-      max-items: 2
+title: "Latest events"
+listing:
+  id: talks
+  sort: "date desc"
+  contents:
+    - "slides/*/*.qmd"
+  exclude:
+    - file: "slides/index_slides.qmd"
+  max-items: 6
+  type: default
 ---
 
-## Blog posts
+Where Skrub has been presented recently. For the full archive, see the
+[Slides page](slides/index_slides.qmd).
 
-:::{#notebooks}
+::: {#talks}
 :::
-
-## Talks
-
-:::{#slides}
-:::
-
