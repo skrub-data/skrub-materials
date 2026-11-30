@@ -148,3 +148,26 @@
 .home-card:hover .external-arrow {
   transform: translate(2px, -2px);
 }
+
+/* ---- Releases ---- */
+#listing-releases .quarto-post {
+  border-left: 4px solid #0d6efd;
+  padding-left: 1rem;
+  background-color: #f8fbff;
+}
+
+#listing-releases .listing-title a {
+  color: #0b5ed7;
+}
+
+.release-card {
+  border-left: 4px solid #0d6efd;
+}
+
+.release-card:hover {
+  border-color: #0d6efd;
+}
+
+.release-card .notebook-link {
+  color: #0b5ed7;
+}

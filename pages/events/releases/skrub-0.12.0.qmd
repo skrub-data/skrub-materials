@@ -1,0 +1,30 @@
+---
+title: "Skrub 0.12.0"
+subtitle: "Release"
+date: 2026-11-24
+author: "Skrub team"
+description: "Skrub 0.12.0 release."
+toc: false
+---
+
+Skrub 0.12.0 was released on November 24, 2026.
+
+```{=html}
+<div class="grid gap-4 notebook-cards">
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card release-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Release notes</h3>
+          <span class="badge rounded-pill text-bg-info">Release</span>
+        </div>
+        <p class="card-text">See what changed in Skrub 0.12.0 and view the full release notes on GitHub.</p>
+        <a class="notebook-link external" href="https://github.com/skrub-data/skrub/releases/tag/0.12.0" target="_blank" rel="noopener">View release notes <span class="arrow">↗</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">github.com/skrub-data/skrub</span>
+      </div>
+    </div>
+  </div>
+</div>
+```

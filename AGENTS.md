@@ -35,6 +35,7 @@ pages/
 
   events/              # Event pages and conference materials
     *.qmd              # Linked automatically from the Latest events page
+    releases/          # Release entries (Releases section)
 
   notebooks/           # Jupyter notebooks converted from .py or .ipynb
     index_notebooks.qmd
@@ -145,6 +146,13 @@ See `pages/events/compute-paris-2026.qmd` and
 The **Slides** page is the library of reusable decks. When adding a reusable
 deck, add its path to the explicit contents list in
 `pages/slides/index_slides.qmd`.
+
+### Adding a Release
+
+Release entries live in `pages/events/releases/` and appear in the **Releases**
+section of the Latest events page. Start from
+`includes/events/_release-template.qmd`. Keep the `release-card` class so the
+entry uses the release styling.
 
 ## Working with Notebooks
 
