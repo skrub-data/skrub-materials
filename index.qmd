@@ -22,7 +22,7 @@ slides, notebooks and talks used to teach and present Skrub.
       <div class="card-body">
         <div class="card-icon">📊</div>
         <h3 class="card-title h5">Slides</h3>
-        <p class="card-text">Presentation decks from talks, workshops and lectures.</p>
+        <p class="card-text">Reusable presentation decks and workshop material.</p>
       </div>
       <div class="card-footer">Browse slides <span class="card-arrow">→</span></div>
     </a>
@@ -42,7 +42,7 @@ slides, notebooks and talks used to teach and present Skrub.
       <div class="card-body">
         <div class="card-icon">🗓️</div>
         <h3 class="card-title h5">Latest events</h3>
-        <p class="card-text">The most recent talks, workshops and conference materials.</p>
+        <p class="card-text">Events and conference materials where Skrub was presented.</p>
       </div>
       <div class="card-footer">See latest events <span class="card-arrow">→</span></div>
     </a>
@@ -54,6 +54,7 @@ slides, notebooks and talks used to teach and present Skrub.
 
 ```{=html}
 <div class="useful-links">
+  <a href="https://skrub-data.org/skrub-tutorials/">Skrub tutorials</a>
   <a href="https://skrub-data.org/stable/reference/index.html">API documentation</a>
   <a href="https://skrub-data.org/stable/auto_examples/index.html">Examples gallery</a>
   <a href="https://github.com/skrub-data/skrub">GitHub repository</a>

@@ -54,6 +54,21 @@ open on another website.
       </div>
     </div>
   </div>
+  <div class="g-col-12 g-col-md-6">
+    <div class="card h-100 notebook-card">
+      <div class="card-body">
+        <div class="d-flex justify-content-between align-items-start gap-2">
+          <h3 class="card-title h5">Skrub tutorials</h3>
+          <span class="badge rounded-pill text-bg-secondary">External</span>
+        </div>
+        <p class="card-text">A full course on Skrub, with a book, slides, and interactive JupyterLite exercises.</p>
+        <a class="notebook-link external" href="https://skrub-data.org/skrub-tutorials/" target="_blank" rel="noopener">Open the tutorials <span class="arrow">↗</span></a>
+      </div>
+      <div class="card-footer">
+        <span class="small text-muted">skrub-data.org</span>
+      </div>
+    </div>
+  </div>
 </div>
 ```
 

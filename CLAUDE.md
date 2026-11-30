@@ -33,9 +33,12 @@ Environment is managed with [pixi](https://pixi.sh). Run `pixi install` to set u
 
 ### Content locations
 
-- [pages/slides/](pages/slides/) — RevealJS slide decks, one subdirectory per talk (each with an `index.qmd`)
+- [pages/slides/](pages/slides/) — reusable RevealJS slide decks, one subdirectory per deck
+- [pages/events/](pages/events/) — event pages and conference materials
 - [pages/notebooks/](pages/notebooks/) — Jupyter-based tutorials
-- [pages/slides/index_slides.qmd](pages/slides/index_slides.qmd) and [pages/notebooks/index_notebooks.qmd](pages/notebooks/index_notebooks.qmd) — auto-generated listing pages
+- [pages/slides/index_slides.qmd](pages/slides/index_slides.qmd) — listing of reusable decks
+- [pages/notebooks/index_notebooks.qmd](pages/notebooks/index_notebooks.qmd) — notebook listing
+- [pages/listings.qmd](pages/listings.qmd) — Latest events listing
 
 ### Modular includes
 
@@ -55,7 +58,7 @@ When editing a shared section, all talks that include it are affected. Check whi
 
 1. Create a subdirectory under `pages/slides/<talk-name>/`
 2. Add an `index.qmd` with RevealJS format and required YAML frontmatter (see existing talks for the pattern)
-3. The talk will appear automatically in the listing page
+3. If the talk is reusable, add its path to the explicit contents list in `pages/slides/index_slides.qmd`. If it is event-specific, create `pages/events/<event>.qmd` (start from `includes/events/_event-template.qmd`) and link to the deck from there.
 
 ### Build / deploy
 

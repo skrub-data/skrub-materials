@@ -1,19 +1,15 @@
 ---
 title: "Latest events"
 listing:
-  id: talks
+  id: events
   sort: "date desc"
   contents:
-    - "slides/*/*.qmd"
     - "events/*.qmd"
-  exclude:
-    - file: "slides/index_slides.qmd"
-  max-items: 6
   type: default
 ---
 
-Recent talks, workshops and conference materials where Skrub was presented.
-For the full archive, see the [Slides page](slides/index_slides.qmd).
+Events and conference materials where Skrub was presented. For reusable decks,
+see the [Slides page](slides/index_slides.qmd).
 
-::: {#talks}
+::: {#events}
 :::

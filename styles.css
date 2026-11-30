@@ -19,6 +19,7 @@
 
 .home-cards {
   margin-top: 1rem;
+  margin-bottom: 2rem;
 }
 
 .home-card {
@@ -95,6 +96,7 @@
 /* ---- Notebook cards ---- */
 .notebook-cards {
   margin-top: 1rem;
+  margin-bottom: 2rem;
 }
 
 .notebook-card {
