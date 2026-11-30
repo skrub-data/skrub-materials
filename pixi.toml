@@ -7,6 +7,7 @@ version = "0.1.0"
 
 [tasks]
 render-all = "quarto render"
+preview = "quarto preview"
 
 [dependencies]
 skrub = "*"
