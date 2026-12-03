@@ -1,0 +1,26 @@
+# Skrub learning materials
+
+> Slides, notebooks, talks and release notes for learning and presenting Skrub.
+
+## Pages
+
+- [Skrub learning materials](https://skrub-data.org/skrub-materials/index.llms.md)
+- [PyData Paris 2025](https://skrub-data.org/skrub-materials/pages/events/pydata-2025.llms.md)
+- [Women in Machine Learning & Data Science](https://skrub-data.org/skrub-materials/pages/events/sprint-wimlds-2025.llms.md)
+- [Skrub master course](https://skrub-data.org/skrub-materials/pages/events/skrub-class-master.llms.md)
+- [Skrub @ PyLadies Tampere](https://skrub-data.org/skrub-materials/pages/events/pyladies-tampere.llms.md)
+- [P16 Day 2025](https://skrub-data.org/skrub-materials/pages/events/p16-day-2025.llms.md)
+- [Compute! Paris 2026](https://skrub-data.org/skrub-materials/pages/events/compute-paris-2026.llms.md)
+- [Latest events](https://skrub-data.org/skrub-materials/pages/listings.llms.md)
+- [What's the best way to encode categorical features? A use case with Skrub encoders](https://skrub-data.org/skrub-materials/pages/notebooks/categorical-encoders/categorical-encoders.llms.md)
+- [Skrub tutorials and long-form posts](https://skrub-data.org/skrub-materials/pages/notebooks/index_notebooks.llms.md)
+- [Skrub slides](https://skrub-data.org/skrub-materials/pages/slides/index_slides.llms.md)
+- [Skrub](https://skrub-data.org/skrub-materials/pages/notebooks/skrub-intro/skrub-intro.llms.md)
+- [All events](https://skrub-data.org/skrub-materials/pages/events-archive.llms.md)
+- [EDF Talk: Skrub](https://skrub-data.org/skrub-materials/pages/events/talk-edf.llms.md)
+- [SODA Kickoff 2025](https://skrub-data.org/skrub-materials/pages/events/soda-kickoff.llms.md)
+- [Skrub 0.12.0](https://skrub-data.org/skrub-materials/pages/events/releases/skrub-0.12.0.llms.md)
+- [Skrub @ CFM](https://skrub-data.org/skrub-materials/pages/events/sprint-cfm-june-2026.llms.md)
+- [Probabl Sprint - July 2025](https://skrub-data.org/skrub-materials/pages/events/probabl-sprint-july-2025.llms.md)
+- [Skrub @ Framatome](https://skrub-data.org/skrub-materials/pages/events/talk-framatome.llms.md)
+- [EuroSciPy 2026](https://skrub-data.org/skrub-materials/pages/events/euroscipy-2026.llms.md)
