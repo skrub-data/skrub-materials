@@ -8,8 +8,10 @@ project:
 
 website:
   title: "Skrub learning materials"
+  description: "Slides, notebooks, talks and release notes for learning and presenting Skrub."
   favicon: "images/skrub.svg"
   site-url: "https://skrub-data.org/skrub-materials/"
+  llms-txt: true
   navbar:
     left:
       # - href: index.qmd
